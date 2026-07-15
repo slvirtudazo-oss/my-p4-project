@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Send feedback or questions about the StudyFlow student project.">
+  <title>Contact | StudyFlow</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="StudyFlow home"><span class="brand-mark">S</span><span>StudyFlow</span></a>
+    <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a class="active" href="contact.html">Contact</a></nav>
+    <div class="header-tools"><button class="theme-button" type="button" aria-label="Switch color theme">☼</button><a class="header-cta" href="#contact-form">Contact <span>↗</span></a></div>
+  </header>
+  <main class="contact-page section-shell">
+    <section class="contact-copy reveal"><p class="eyebrow"><span></span>Contact page</p><h1>Questions or<br><em>feedback?</em></h1><p>This form is part of my JavaScript activity. Try submitting it with an empty field to see the validation messages.</p><div class="contact-detail"><small>Project</small><span>Web Technologies mini-project</span></div><div class="contact-detail"><small>Created by</small><span>Jane, 2026</span></div></section>
+    <section class="form-card reveal delay-one">
+      <p class="form-intro">Send a short message.</p>
+      <form id="contact-form" novalidate>
+        <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Enter your name"><small class="error" id="name-error"></small></div>
+        <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"><small class="error" id="email-error"></small></div>
+        <div class="field"><label for="topic">Topic</label><select id="topic" name="topic"><option value="">Choose a topic</option><option>Weekly planner</option><option>Study timer</option><option>Website feedback</option><option>Other question</option></select><small class="error" id="topic-error"></small></div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Type your message here"></textarea><small class="error" id="message-error"></small></div>
+        <button class="button button-primary submit-button" type="submit">Submit form <span>↗</span></button><p class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">S</span><span>StudyFlow</span></a><p>Web Technologies mini-project by Jane.</p><p>© <span class="current-year"></span> StudyFlow</p></footer>
+</body></html>
